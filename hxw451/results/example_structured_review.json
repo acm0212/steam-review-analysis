@@ -1,0 +1,34 @@
+{
+  "model": "Qwen3-1.7B",
+  "record": {
+    "appid": 1000380,
+    "aspects": [
+      {
+        "aspect": "gameplay",
+        "criticism": null,
+        "praise": "nice gameplay"
+      },
+      {
+        "aspect": "performance_stability",
+        "criticism": "has a little bit of optimization problems",
+        "praise": null
+      },
+      {
+        "aspect": "overall",
+        "criticism": null,
+        "praise": "You should play it."
+      }
+    ],
+    "chunks": 1,
+    "game": "Rogue Reaper",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Free To Play",
+      "Indie"
+    ],
+    "review_id": "csv-60376",
+    "voted_up": 1
+  },
+  "review": "I download it and finish it sometimes, quite chill, nice gameplay, but has a little bit of optimization problems, it is good tho. You should play it."
+}

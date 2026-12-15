@@ -1,0 +1,925 @@
+genre,aspect,sentiment,review_count,denominator,share
+360 Video,audio,criticism,0,1,0.0000000000
+360 Video,audio,praise,0,1,0.0000000000
+360 Video,community_moderation,criticism,0,1,0.0000000000
+360 Video,community_moderation,praise,0,1,0.0000000000
+360 Video,content_replayability,criticism,0,1,0.0000000000
+360 Video,content_replayability,praise,0,1,0.0000000000
+360 Video,difficulty_balance,criticism,0,1,0.0000000000
+360 Video,difficulty_balance,praise,0,1,0.0000000000
+360 Video,gameplay,criticism,0,1,0.0000000000
+360 Video,gameplay,praise,0,1,0.0000000000
+360 Video,interface_accessibility,criticism,0,1,0.0000000000
+360 Video,interface_accessibility,praise,0,1,0.0000000000
+360 Video,multiplayer_online,criticism,0,1,0.0000000000
+360 Video,multiplayer_online,praise,0,1,0.0000000000
+360 Video,other,criticism,0,1,0.0000000000
+360 Video,other,praise,0,1,0.0000000000
+360 Video,overall,criticism,0,1,0.0000000000
+360 Video,overall,praise,1,1,1.0000000000
+360 Video,performance_stability,criticism,0,1,0.0000000000
+360 Video,performance_stability,praise,0,1,0.0000000000
+360 Video,price_monetization,criticism,0,1,0.0000000000
+360 Video,price_monetization,praise,0,1,0.0000000000
+360 Video,story_characters,criticism,0,1,0.0000000000
+360 Video,story_characters,praise,0,1,0.0000000000
+360 Video,support_updates,criticism,0,1,0.0000000000
+360 Video,support_updates,praise,0,1,0.0000000000
+360 Video,visuals,criticism,0,1,0.0000000000
+360 Video,visuals,praise,0,1,0.0000000000
+Accounting,audio,criticism,6,461,0.0130151844
+Accounting,audio,praise,6,461,0.0130151844
+Accounting,community_moderation,criticism,26,461,0.0563991323
+Accounting,community_moderation,praise,11,461,0.0238611714
+Accounting,content_replayability,criticism,26,461,0.0563991323
+Accounting,content_replayability,praise,41,461,0.0889370933
+Accounting,difficulty_balance,criticism,10,461,0.0216919740
+Accounting,difficulty_balance,praise,0,461,0.0000000000
+Accounting,gameplay,criticism,34,461,0.0737527115
+Accounting,gameplay,praise,55,461,0.1193058568
+Accounting,interface_accessibility,criticism,12,461,0.0260303688
+Accounting,interface_accessibility,praise,14,461,0.0303687636
+Accounting,multiplayer_online,criticism,3,461,0.0065075922
+Accounting,multiplayer_online,praise,0,461,0.0000000000
+Accounting,other,criticism,8,461,0.0173535792
+Accounting,other,praise,7,461,0.0151843818
+Accounting,overall,criticism,32,461,0.0694143167
+Accounting,overall,praise,49,461,0.1062906725
+Accounting,performance_stability,criticism,128,461,0.2776572668
+Accounting,performance_stability,praise,22,461,0.0477223427
+Accounting,price_monetization,criticism,46,461,0.0997830803
+Accounting,price_monetization,praise,62,461,0.1344902386
+Accounting,story_characters,criticism,4,461,0.0086767896
+Accounting,story_characters,praise,7,461,0.0151843818
+Accounting,support_updates,criticism,4,461,0.0086767896
+Accounting,support_updates,praise,1,461,0.0021691974
+Accounting,visuals,criticism,17,461,0.0368763557
+Accounting,visuals,praise,21,461,0.0455531453
+Action,audio,criticism,197208,22818991,0.0086422752
+Action,audio,praise,599342,22818991,0.0262650526
+Action,community_moderation,criticism,1398254,22818991,0.0612758908
+Action,community_moderation,praise,582038,22818991,0.0255067369
+Action,content_replayability,criticism,800724,22818991,0.0350902457
+Action,content_replayability,praise,1284124,22818991,0.0562743550
+Action,difficulty_balance,criticism,860412,22818991,0.0377059617
+Action,difficulty_balance,praise,341897,22818991,0.0149830025
+Action,gameplay,criticism,3203694,22818991,0.1403959535
+Action,gameplay,praise,6067829,22818991,0.2659113630
+Action,interface_accessibility,criticism,99177,22818991,0.0043462483
+Action,interface_accessibility,praise,29434,22818991,0.0012898905
+Action,multiplayer_online,criticism,620396,22818991,0.0271877052
+Action,multiplayer_online,praise,418612,22818991,0.0183448953
+Action,other,criticism,270165,22818991,0.0118394805
+Action,other,praise,245810,22818991,0.0107721678
+Action,overall,criticism,1556931,22818991,0.0682296163
+Action,overall,praise,6445454,22818991,0.2824600790
+Action,performance_stability,criticism,2030361,22818991,0.0889768088
+Action,performance_stability,praise,463763,22818991,0.0203235542
+Action,price_monetization,criticism,1148524,22818991,0.0503319362
+Action,price_monetization,praise,959745,22818991,0.0420590463
+Action,story_characters,criticism,1009596,22818991,0.0442436741
+Action,story_characters,praise,2565447,22818991,0.1124259613
+Action,support_updates,criticism,143714,22818991,0.0062979998
+Action,support_updates,praise,135085,22818991,0.0059198498
+Action,visuals,criticism,355248,22818991,0.0155680854
+Action,visuals,praise,1375034,22818991,0.0602583173
+Adventure,audio,criticism,139596,14302091,0.0097605308
+Adventure,audio,praise,505313,14302091,0.0353314071
+Adventure,community_moderation,criticism,709257,14302091,0.0495911402
+Adventure,community_moderation,praise,313660,14302091,0.0219310589
+Adventure,content_replayability,criticism,626775,14302091,0.0438240115
+Adventure,content_replayability,praise,1002722,14302091,0.0701101678
+Adventure,difficulty_balance,criticism,505621,14302091,0.0353529424
+Adventure,difficulty_balance,praise,205995,14302091,0.0144031387
+Adventure,gameplay,criticism,2070999,14302091,0.1448039311
+Adventure,gameplay,praise,3811107,14302091,0.2664720145
+Adventure,interface_accessibility,criticism,67682,14302091,0.0047323150
+Adventure,interface_accessibility,praise,22710,14302091,0.0015878797
+Adventure,multiplayer_online,criticism,292006,14302091,0.0204170145
+Adventure,multiplayer_online,praise,201320,14302091,0.0140762634
+Adventure,other,criticism,180518,14302091,0.0126217908
+Adventure,other,praise,180596,14302091,0.0126272445
+Adventure,overall,criticism,942316,14302091,0.0658865896
+Adventure,overall,praise,4175006,14302091,0.2919157765
+Adventure,performance_stability,criticism,1341650,14302091,0.0938079614
+Adventure,performance_stability,praise,300212,14302091,0.0209907768
+Adventure,price_monetization,criticism,693102,14302091,0.0484615851
+Adventure,price_monetization,praise,615157,14302091,0.0430116827
+Adventure,story_characters,criticism,861234,14302091,0.0602173486
+Adventure,story_characters,praise,2568864,14302091,0.1796145752
+Adventure,support_updates,criticism,88576,14302091,0.0061932203
+Adventure,support_updates,praise,93079,14302091,0.0065080693
+Adventure,visuals,criticism,256396,14302091,0.0179271688
+Adventure,visuals,praise,1226726,14302091,0.0857724930
+Animation & Modeling,audio,criticism,601,172767,0.0034786736
+Animation & Modeling,audio,praise,760,172767,0.0043989882
+Animation & Modeling,community_moderation,criticism,6539,172767,0.0378486632
+Animation & Modeling,community_moderation,praise,5136,172767,0.0297278994
+Animation & Modeling,content_replayability,criticism,2617,172767,0.0151475687
+Animation & Modeling,content_replayability,praise,7931,172767,0.0459057575
+Animation & Modeling,difficulty_balance,criticism,1443,172767,0.0083522895
+Animation & Modeling,difficulty_balance,praise,353,172767,0.0020432143
+Animation & Modeling,gameplay,criticism,6922,172767,0.0400655218
+Animation & Modeling,gameplay,praise,14993,172767,0.0867816192
+Animation & Modeling,interface_accessibility,criticism,1192,172767,0.0068994658
+Animation & Modeling,interface_accessibility,praise,2530,172767,0.0146440003
+Animation & Modeling,multiplayer_online,criticism,182,172767,0.0010534419
+Animation & Modeling,multiplayer_online,praise,109,172767,0.0006309075
+Animation & Modeling,other,criticism,3291,172767,0.0190487767
+Animation & Modeling,other,praise,7189,172767,0.0416109558
+Animation & Modeling,overall,criticism,4367,172767,0.0252768179
+Animation & Modeling,overall,praise,34139,172767,0.1976013938
+Animation & Modeling,performance_stability,criticism,11074,172767,0.0640978891
+Animation & Modeling,performance_stability,praise,4758,172767,0.0275399816
+Animation & Modeling,price_monetization,criticism,4864,172767,0.0281535247
+Animation & Modeling,price_monetization,praise,14532,172767,0.0841132855
+Animation & Modeling,story_characters,criticism,2880,172767,0.0166698501
+Animation & Modeling,story_characters,praise,6701,172767,0.0387863423
+Animation & Modeling,support_updates,criticism,506,172767,0.0029288001
+Animation & Modeling,support_updates,praise,666,172767,0.0038549028
+Animation & Modeling,visuals,criticism,4440,172767,0.0256993523
+Animation & Modeling,visuals,praise,26754,172767,0.1548559621
+Audio Production,audio,criticism,1417,23589,0.0600703718
+Audio Production,audio,praise,2110,23589,0.0894484717
+Audio Production,community_moderation,criticism,2386,23589,0.1011488406
+Audio Production,community_moderation,praise,1552,23589,0.0657933783
+Audio Production,content_replayability,criticism,376,23589,0.0159396329
+Audio Production,content_replayability,praise,783,23589,0.0331934376
+Audio Production,difficulty_balance,criticism,99,23589,0.0041968714
+Audio Production,difficulty_balance,praise,28,23589,0.0011869939
+Audio Production,gameplay,criticism,850,23589,0.0360337445
+Audio Production,gameplay,praise,2018,23589,0.0855483488
+Audio Production,interface_accessibility,criticism,227,23589,0.0096231294
+Audio Production,interface_accessibility,praise,455,23589,0.0192886515
+Audio Production,multiplayer_online,criticism,91,23589,0.0038577303
+Audio Production,multiplayer_online,praise,68,23589,0.0028826996
+Audio Production,other,criticism,334,23589,0.0141591420
+Audio Production,other,praise,596,23589,0.0252660138
+Audio Production,overall,criticism,747,23589,0.0316673026
+Audio Production,overall,praise,3754,23589,0.1591419730
+Audio Production,performance_stability,criticism,2078,23589,0.0880919072
+Audio Production,performance_stability,praise,933,23589,0.0395523337
+Audio Production,price_monetization,criticism,1029,23589,0.0436220272
+Audio Production,price_monetization,praise,1624,23589,0.0688456484
+Audio Production,story_characters,criticism,173,23589,0.0073339268
+Audio Production,story_characters,praise,387,23589,0.0164059519
+Audio Production,support_updates,criticism,101,23589,0.0042816567
+Audio Production,support_updates,praise,114,23589,0.0048327610
+Audio Production,visuals,criticism,181,23589,0.0076730680
+Audio Production,visuals,praise,537,23589,0.0227648480
+Casual,audio,criticism,53884,5545020,0.0097175484
+Casual,audio,praise,163739,5545020,0.0295290188
+Casual,community_moderation,criticism,326554,5545020,0.0588914017
+Casual,community_moderation,praise,196934,5545020,0.0355154715
+Casual,content_replayability,criticism,234400,5545020,0.0422721649
+Casual,content_replayability,praise,376614,5545020,0.0679193222
+Casual,difficulty_balance,criticism,136487,5545020,0.0246143386
+Casual,difficulty_balance,praise,53801,5545020,0.0097025800
+Casual,gameplay,criticism,664122,5545020,0.1197690901
+Casual,gameplay,praise,1270912,5545020,0.2291988126
+Casual,interface_accessibility,criticism,27993,5545020,0.0050483136
+Casual,interface_accessibility,praise,11057,5545020,0.0019940415
+Casual,multiplayer_online,criticism,88024,5545020,0.0158744243
+Casual,multiplayer_online,praise,77683,5545020,0.0140095076
+Casual,other,criticism,75151,5545020,0.0135528817
+Casual,other,praise,81133,5545020,0.0146316875
+Casual,overall,criticism,333299,5545020,0.0601078084
+Casual,overall,praise,1508829,5545020,0.2721052404
+Casual,performance_stability,criticism,348639,5545020,0.0628742547
+Casual,performance_stability,praise,73043,5545020,0.0131727207
+Casual,price_monetization,criticism,249515,5545020,0.0449980343
+Casual,price_monetization,praise,297251,5545020,0.0536068400
+Casual,story_characters,criticism,255608,5545020,0.0460968581
+Casual,story_characters,praise,690125,5545020,0.1244585231
+Casual,support_updates,criticism,21900,5545020,0.0039494898
+Casual,support_updates,praise,28696,5545020,0.0051750940
+Casual,visuals,criticism,88028,5545020,0.0158751456
+Casual,visuals,praise,348731,5545020,0.0628908462
+Design & Illustration,audio,criticism,575,168185,0.0034188542
+Design & Illustration,audio,praise,775,168185,0.0046080209
+Design & Illustration,community_moderation,criticism,6103,168185,0.0362874216
+Design & Illustration,community_moderation,praise,5247,168185,0.0311977881
+Design & Illustration,content_replayability,criticism,3085,168185,0.0183428962
+Design & Illustration,content_replayability,praise,9138,168185,0.0543330261
+Design & Illustration,difficulty_balance,criticism,1026,168185,0.0061004251
+Design & Illustration,difficulty_balance,praise,294,168185,0.0017480750
+Design & Illustration,gameplay,criticism,6374,168185,0.0378987425
+Design & Illustration,gameplay,praise,16411,168185,0.0975770729
+Design & Illustration,interface_accessibility,criticism,1320,168185,0.0078485002
+Design & Illustration,interface_accessibility,praise,2801,168185,0.0166542795
+Design & Illustration,multiplayer_online,criticism,162,168185,0.0009632250
+Design & Illustration,multiplayer_online,praise,125,168185,0.0007432292
+Design & Illustration,other,criticism,3313,168185,0.0196985462
+Design & Illustration,other,praise,7246,168185,0.0430835092
+Design & Illustration,overall,criticism,3731,168185,0.0221839046
+Design & Illustration,overall,praise,33538,168185,0.1994113625
+Design & Illustration,performance_stability,criticism,10152,168185,0.0603621013
+Design & Illustration,performance_stability,praise,5804,168185,0.0345096174
+Design & Illustration,price_monetization,criticism,5679,168185,0.0337663882
+Design & Illustration,price_monetization,praise,15713,168185,0.0934268811
+Design & Illustration,story_characters,criticism,2743,168185,0.0163094212
+Design & Illustration,story_characters,praise,6648,168185,0.0395279008
+Design & Illustration,support_updates,criticism,530,168185,0.0031512917
+Design & Illustration,support_updates,praise,834,168185,0.0049588251
+Design & Illustration,visuals,criticism,4335,168185,0.0257751880
+Design & Illustration,visuals,praise,26174,168185,0.1556262449
+Documentary,audio,criticism,0,1,0.0000000000
+Documentary,audio,praise,0,1,0.0000000000
+Documentary,community_moderation,criticism,0,1,0.0000000000
+Documentary,community_moderation,praise,0,1,0.0000000000
+Documentary,content_replayability,criticism,0,1,0.0000000000
+Documentary,content_replayability,praise,0,1,0.0000000000
+Documentary,difficulty_balance,criticism,0,1,0.0000000000
+Documentary,difficulty_balance,praise,0,1,0.0000000000
+Documentary,gameplay,criticism,0,1,0.0000000000
+Documentary,gameplay,praise,0,1,0.0000000000
+Documentary,interface_accessibility,criticism,0,1,0.0000000000
+Documentary,interface_accessibility,praise,0,1,0.0000000000
+Documentary,multiplayer_online,criticism,0,1,0.0000000000
+Documentary,multiplayer_online,praise,0,1,0.0000000000
+Documentary,other,criticism,0,1,0.0000000000
+Documentary,other,praise,0,1,0.0000000000
+Documentary,overall,criticism,0,1,0.0000000000
+Documentary,overall,praise,1,1,1.0000000000
+Documentary,performance_stability,criticism,0,1,0.0000000000
+Documentary,performance_stability,praise,0,1,0.0000000000
+Documentary,price_monetization,criticism,0,1,0.0000000000
+Documentary,price_monetization,praise,0,1,0.0000000000
+Documentary,story_characters,criticism,0,1,0.0000000000
+Documentary,story_characters,praise,0,1,0.0000000000
+Documentary,support_updates,criticism,0,1,0.0000000000
+Documentary,support_updates,praise,0,1,0.0000000000
+Documentary,visuals,criticism,0,1,0.0000000000
+Documentary,visuals,praise,0,1,0.0000000000
+Early Access,audio,criticism,12529,1417217,0.0088405657
+Early Access,audio,praise,20227,1417217,0.0142723380
+Early Access,community_moderation,criticism,100282,1417217,0.0707598060
+Early Access,community_moderation,praise,66921,1417217,0.0472200094
+Early Access,content_replayability,criticism,59908,1417217,0.0422715787
+Early Access,content_replayability,praise,92820,1417217,0.0654945573
+Early Access,difficulty_balance,criticism,50513,1417217,0.0356423893
+Early Access,difficulty_balance,praise,18003,1417217,0.0127030652
+Early Access,gameplay,criticism,204590,1417217,0.1443603908
+Early Access,gameplay,praise,376868,1417217,0.2659211680
+Early Access,interface_accessibility,criticism,9164,1417217,0.0064661940
+Early Access,interface_accessibility,praise,2528,1417217,0.0017837776
+Early Access,multiplayer_online,criticism,30752,1417217,0.0216988647
+Early Access,multiplayer_online,praise,25412,1417217,0.0179309167
+Early Access,other,criticism,18900,1417217,0.0133359958
+Early Access,other,praise,18330,1417217,0.0129337991
+Early Access,overall,criticism,90458,1417217,0.0638279106
+Early Access,overall,praise,363532,1417217,0.2565111765
+Early Access,performance_stability,criticism,143870,1417217,0.1015158582
+Early Access,performance_stability,praise,31028,1417217,0.0218936126
+Early Access,price_monetization,criticism,57832,1417217,0.0408067360
+Early Access,price_monetization,praise,51360,1417217,0.0362400395
+Early Access,story_characters,criticism,46963,1417217,0.0331374800
+Early Access,story_characters,praise,106139,1417217,0.0748925535
+Early Access,support_updates,criticism,15296,1417217,0.0107929837
+Early Access,support_updates,praise,21927,1417217,0.0154718720
+Early Access,visuals,criticism,22987,1417217,0.0162198167
+Early Access,visuals,praise,59815,1417217,0.0422059572
+Education,audio,criticism,187,21115,0.0088562633
+Education,audio,praise,231,21115,0.0109400900
+Education,community_moderation,criticism,1097,21115,0.0519535875
+Education,community_moderation,praise,881,21115,0.0417238930
+Education,content_replayability,criticism,949,21115,0.0449443524
+Education,content_replayability,praise,1740,21115,0.0824058726
+Education,difficulty_balance,criticism,323,21115,0.0152971821
+Education,difficulty_balance,praise,74,21115,0.0035046176
+Education,gameplay,criticism,2300,21115,0.1089273029
+Education,gameplay,praise,5484,21115,0.2597205778
+Education,interface_accessibility,criticism,316,21115,0.0149656642
+Education,interface_accessibility,praise,508,21115,0.0240587260
+Education,multiplayer_online,criticism,72,21115,0.0034098982
+Education,multiplayer_online,praise,49,21115,0.0023206251
+Education,other,criticism,468,21115,0.0221643381
+Education,other,praise,711,21115,0.0336727445
+Education,overall,criticism,875,21115,0.0414397348
+Education,overall,praise,4079,21115,0.1931802036
+Education,performance_stability,criticism,2683,21115,0.1270660668
+Education,performance_stability,praise,914,21115,0.0432867630
+Education,price_monetization,criticism,2077,21115,0.0983660905
+Education,price_monetization,praise,1848,21115,0.0875207199
+Education,story_characters,criticism,421,21115,0.0199384324
+Education,story_characters,praise,917,21115,0.0434288421
+Education,support_updates,criticism,268,21115,0.0126923988
+Education,support_updates,praise,332,21115,0.0157234194
+Education,visuals,criticism,517,21115,0.0244849633
+Education,visuals,praise,889,21115,0.0421027705
+Episodic,audio,criticism,0,1,0.0000000000
+Episodic,audio,praise,0,1,0.0000000000
+Episodic,community_moderation,criticism,0,1,0.0000000000
+Episodic,community_moderation,praise,0,1,0.0000000000
+Episodic,content_replayability,criticism,0,1,0.0000000000
+Episodic,content_replayability,praise,0,1,0.0000000000
+Episodic,difficulty_balance,criticism,0,1,0.0000000000
+Episodic,difficulty_balance,praise,0,1,0.0000000000
+Episodic,gameplay,criticism,0,1,0.0000000000
+Episodic,gameplay,praise,0,1,0.0000000000
+Episodic,interface_accessibility,criticism,0,1,0.0000000000
+Episodic,interface_accessibility,praise,0,1,0.0000000000
+Episodic,multiplayer_online,criticism,0,1,0.0000000000
+Episodic,multiplayer_online,praise,0,1,0.0000000000
+Episodic,other,criticism,0,1,0.0000000000
+Episodic,other,praise,0,1,0.0000000000
+Episodic,overall,criticism,0,1,0.0000000000
+Episodic,overall,praise,1,1,1.0000000000
+Episodic,performance_stability,criticism,0,1,0.0000000000
+Episodic,performance_stability,praise,0,1,0.0000000000
+Episodic,price_monetization,criticism,0,1,0.0000000000
+Episodic,price_monetization,praise,0,1,0.0000000000
+Episodic,story_characters,criticism,0,1,0.0000000000
+Episodic,story_characters,praise,0,1,0.0000000000
+Episodic,support_updates,criticism,0,1,0.0000000000
+Episodic,support_updates,praise,0,1,0.0000000000
+Episodic,visuals,criticism,0,1,0.0000000000
+Episodic,visuals,praise,0,1,0.0000000000
+Free To Play,audio,criticism,43169,6813968,0.0063353688
+Free To Play,audio,praise,75086,6813968,0.0110194236
+Free To Play,community_moderation,criticism,641736,6813968,0.0941794854
+Free To Play,community_moderation,praise,206780,6813968,0.0303464883
+Free To Play,content_replayability,criticism,214575,6813968,0.0314904619
+Free To Play,content_replayability,praise,266586,6813968,0.0391234593
+Free To Play,difficulty_balance,criticism,238523,6813968,0.0350050074
+Free To Play,difficulty_balance,praise,62746,6813968,0.0092084377
+Free To Play,gameplay,criticism,854686,6813968,0.1254314667
+Free To Play,gameplay,praise,1326039,6813968,0.1946059917
+Free To Play,interface_accessibility,criticism,26206,6813968,0.0038459235
+Free To Play,interface_accessibility,praise,7065,6813968,0.0010368408
+Free To Play,multiplayer_online,criticism,206211,6813968,0.0302629833
+Free To Play,multiplayer_online,praise,96066,6813968,0.0140983932
+Free To Play,other,criticism,78396,6813968,0.0115051905
+Free To Play,other,praise,61273,6813968,0.0089922641
+Free To Play,overall,criticism,555535,6813968,0.0815288537
+Free To Play,overall,praise,1748118,6813968,0.2565491942
+Free To Play,performance_stability,criticism,510853,6813968,0.0749714410
+Free To Play,performance_stability,praise,79697,6813968,0.0116961218
+Free To Play,price_monetization,criticism,423322,6813968,0.0621256220
+Free To Play,price_monetization,praise,277032,6813968,0.0406564868
+Free To Play,story_characters,criticism,218528,6813968,0.0320705938
+Free To Play,story_characters,praise,444609,6813968,0.0652496460
+Free To Play,support_updates,criticism,46209,6813968,0.0067815112
+Free To Play,support_updates,praise,29476,6813968,0.0043258201
+Free To Play,visuals,criticism,74208,6813968,0.0108905707
+Free To Play,visuals,praise,217985,6813968,0.0319909046
+Game Development,audio,criticism,155,28862,0.0053703832
+Game Development,audio,praise,176,28862,0.0060979835
+Game Development,community_moderation,criticism,1173,28862,0.0406416742
+Game Development,community_moderation,praise,1193,28862,0.0413346268
+Game Development,content_replayability,criticism,975,28862,0.0337814427
+Game Development,content_replayability,praise,2433,28862,0.0842976925
+Game Development,difficulty_balance,criticism,352,28862,0.0121959670
+Game Development,difficulty_balance,praise,98,28862,0.0033954681
+Game Development,gameplay,criticism,2444,28862,0.0846788164
+Game Development,gameplay,praise,7649,28862,0.2650197492
+Game Development,interface_accessibility,criticism,379,28862,0.0131314531
+Game Development,interface_accessibility,praise,899,28862,0.0311482226
+Game Development,multiplayer_online,criticism,57,28862,0.0019749151
+Game Development,multiplayer_online,praise,38,28862,0.0013166101
+Game Development,other,criticism,561,28862,0.0194373224
+Game Development,other,praise,1077,28862,0.0373155014
+Game Development,overall,criticism,878,28862,0.0304206223
+Game Development,overall,praise,5394,28862,0.1868893355
+Game Development,performance_stability,criticism,2503,28862,0.0867230268
+Game Development,performance_stability,praise,998,28862,0.0345783383
+Game Development,price_monetization,criticism,2035,28862,0.0705079343
+Game Development,price_monetization,praise,2598,28862,0.0900145520
+Game Development,story_characters,criticism,512,28862,0.0177395884
+Game Development,story_characters,praise,1957,28862,0.0678054189
+Game Development,support_updates,criticism,270,28862,0.0093548611
+Game Development,support_updates,praise,494,28862,0.0171159310
+Game Development,visuals,criticism,612,28862,0.0212043517
+Game Development,visuals,praise,2670,28862,0.0925091816
+Gore,audio,criticism,340,11747,0.0289435601
+Gore,audio,praise,324,11747,0.0275815102
+Gore,community_moderation,criticism,692,11747,0.0589086575
+Gore,community_moderation,praise,252,11747,0.0214522857
+Gore,content_replayability,criticism,821,11747,0.0698901847
+Gore,content_replayability,praise,666,11747,0.0566953265
+Gore,difficulty_balance,criticism,468,11747,0.0398399591
+Gore,difficulty_balance,praise,134,11747,0.0114071678
+Gore,gameplay,criticism,2605,11747,0.2217587469
+Gore,gameplay,praise,2328,11747,0.1981782583
+Gore,interface_accessibility,criticism,139,11747,0.0118328084
+Gore,interface_accessibility,praise,11,11747,0.0009364093
+Gore,multiplayer_online,criticism,222,11747,0.0188984422
+Gore,multiplayer_online,praise,89,11747,0.0075764025
+Gore,other,criticism,214,11747,0.0182174172
+Gore,other,praise,155,11747,0.0131948583
+Gore,overall,criticism,1344,11747,0.1144121903
+Gore,overall,praise,2593,11747,0.2207372095
+Gore,performance_stability,criticism,1438,11747,0.1224142334
+Gore,performance_stability,praise,182,11747,0.0154933174
+Gore,price_monetization,criticism,768,11747,0.0653783945
+Gore,price_monetization,praise,885,11747,0.0753383843
+Gore,story_characters,criticism,1047,11747,0.0891291394
+Gore,story_characters,praise,1421,11747,0.1209670554
+Gore,support_updates,criticism,88,11747,0.0074912744
+Gore,support_updates,praise,81,11747,0.0068953775
+Gore,visuals,criticism,587,11747,0.0499702052
+Gore,visuals,praise,871,11747,0.0741465906
+Indie,audio,criticism,152579,16012749,0.0095285950
+Indie,audio,praise,620177,16012749,0.0387302018
+Indie,community_moderation,criticism,721350,16012749,0.0450484798
+Indie,community_moderation,praise,449625,16012749,0.0280791887
+Indie,content_replayability,criticism,652977,16012749,0.0407785696
+Indie,content_replayability,praise,1220138,16012749,0.0761979096
+Indie,difficulty_balance,criticism,582505,16012749,0.0363775764
+Indie,difficulty_balance,praise,274940,16012749,0.0171700687
+Indie,gameplay,criticism,2260147,16012749,0.1411467200
+Indie,gameplay,praise,4647557,16012749,0.2902410448
+Indie,interface_accessibility,criticism,78966,16012749,0.0049314456
+Indie,interface_accessibility,praise,29174,16012749,0.0018219233
+Indie,multiplayer_online,criticism,244814,16012749,0.0152886928
+Indie,multiplayer_online,praise,241623,16012749,0.0150894141
+Indie,other,criticism,193316,16012749,0.0120726304
+Indie,other,praise,215802,16012749,0.0134768864
+Indie,overall,criticism,922236,16012749,0.0575938585
+Indie,overall,praise,4682296,16012749,0.2924105037
+Indie,performance_stability,criticism,1042058,16012749,0.0650767710
+Indie,performance_stability,praise,238994,16012749,0.0149252324
+Indie,price_monetization,criticism,578489,16012749,0.0361267762
+Indie,price_monetization,praise,784995,16012749,0.0490231253
+Indie,story_characters,criticism,762584,16012749,0.0476235530
+Indie,story_characters,praise,2271394,16012749,0.1418490979
+Indie,support_updates,criticism,73685,16012749,0.0046016459
+Indie,support_updates,praise,125125,16012749,0.0078140861
+Indie,visuals,criticism,254749,16012749,0.0159091359
+Indie,visuals,praise,1174361,16012749,0.0733391250
+Massively Multiplayer,audio,criticism,19267,3411316,0.0056479669
+Massively Multiplayer,audio,praise,27339,3411316,0.0080142092
+Massively Multiplayer,community_moderation,criticism,341985,3411316,0.1002501674
+Massively Multiplayer,community_moderation,praise,129174,3411316,0.0378663249
+Massively Multiplayer,content_replayability,criticism,127204,3411316,0.0372888352
+Massively Multiplayer,content_replayability,praise,154637,3411316,0.0453305997
+Massively Multiplayer,difficulty_balance,criticism,157894,3411316,0.0462853632
+Massively Multiplayer,difficulty_balance,praise,37114,3411316,0.0108796722
+Massively Multiplayer,gameplay,criticism,530745,3411316,0.1555836516
+Massively Multiplayer,gameplay,praise,758787,3411316,0.2224323399
+Massively Multiplayer,interface_accessibility,criticism,16044,3411316,0.0047031703
+Massively Multiplayer,interface_accessibility,praise,3964,3411316,0.0011620149
+Massively Multiplayer,multiplayer_online,criticism,132322,3411316,0.0387891359
+Massively Multiplayer,multiplayer_online,praise,57529,3411316,0.0168641662
+Massively Multiplayer,other,criticism,39836,3411316,0.0116776048
+Massively Multiplayer,other,praise,28188,3411316,0.0082630867
+Massively Multiplayer,overall,criticism,306710,3411316,0.0899095833
+Massively Multiplayer,overall,praise,803823,3411316,0.2356342831
+Massively Multiplayer,performance_stability,criticism,434114,3411316,0.1272570468
+Massively Multiplayer,performance_stability,praise,61444,3411316,0.0180118171
+Massively Multiplayer,price_monetization,criticism,263215,3411316,0.0771593719
+Massively Multiplayer,price_monetization,praise,125610,3411316,0.0368215668
+Massively Multiplayer,story_characters,criticism,97953,3411316,0.0287141385
+Massively Multiplayer,story_characters,praise,185760,3411316,0.0544540582
+Massively Multiplayer,support_updates,criticism,40311,3411316,0.0118168472
+Massively Multiplayer,support_updates,praise,26303,3411316,0.0077105141
+Massively Multiplayer,visuals,criticism,48263,3411316,0.0141479124
+Massively Multiplayer,visuals,praise,117803,3411316,0.0345330072
+Movie,audio,criticism,14,1198,0.0116861436
+Movie,audio,praise,17,1198,0.0141903172
+Movie,community_moderation,criticism,106,1198,0.0884808013
+Movie,community_moderation,praise,19,1198,0.0158597663
+Movie,content_replayability,criticism,126,1198,0.1051752922
+Movie,content_replayability,praise,59,1198,0.0492487479
+Movie,difficulty_balance,criticism,165,1198,0.1377295492
+Movie,difficulty_balance,praise,11,1198,0.0091819699
+Movie,gameplay,criticism,451,1198,0.3764607679
+Movie,gameplay,praise,319,1198,0.2662771285
+Movie,interface_accessibility,criticism,26,1198,0.0217028381
+Movie,interface_accessibility,praise,2,1198,0.0016694491
+Movie,multiplayer_online,criticism,230,1198,0.1919866444
+Movie,multiplayer_online,praise,26,1198,0.0217028381
+Movie,other,criticism,36,1198,0.0300500835
+Movie,other,praise,20,1198,0.0166944908
+Movie,overall,criticism,192,1198,0.1602671119
+Movie,overall,praise,166,1198,0.1385642738
+Movie,performance_stability,criticism,177,1198,0.1477462437
+Movie,performance_stability,praise,23,1198,0.0191986644
+Movie,price_monetization,criticism,152,1198,0.1268781302
+Movie,price_monetization,praise,60,1198,0.0500834725
+Movie,story_characters,criticism,81,1198,0.0676126878
+Movie,story_characters,praise,119,1198,0.0993322204
+Movie,support_updates,criticism,22,1198,0.0183639399
+Movie,support_updates,praise,15,1198,0.0125208681
+Movie,visuals,criticism,32,1198,0.0267111853
+Movie,visuals,praise,132,1198,0.1101836394
+Nudity,audio,criticism,193,5608,0.0344151213
+Nudity,audio,praise,269,5608,0.0479671897
+Nudity,community_moderation,criticism,346,5608,0.0616975749
+Nudity,community_moderation,praise,87,5608,0.0155135521
+Nudity,content_replayability,criticism,464,5608,0.0827389444
+Nudity,content_replayability,praise,310,5608,0.0552781740
+Nudity,difficulty_balance,criticism,210,5608,0.0374465050
+Nudity,difficulty_balance,praise,58,5608,0.0103423680
+Nudity,gameplay,criticism,1326,5608,0.2364479315
+Nudity,gameplay,praise,1001,5608,0.1784950071
+Nudity,interface_accessibility,criticism,70,5608,0.0124821683
+Nudity,interface_accessibility,praise,10,5608,0.0017831669
+Nudity,multiplayer_online,criticism,17,5608,0.0030313837
+Nudity,multiplayer_online,praise,1,5608,0.0001783167
+Nudity,other,criticism,159,5608,0.0283523538
+Nudity,other,praise,119,5608,0.0212196862
+Nudity,overall,criticism,698,5608,0.1244650499
+Nudity,overall,praise,1052,5608,0.1875891583
+Nudity,performance_stability,criticism,476,5608,0.0848787447
+Nudity,performance_stability,praise,69,5608,0.0123038516
+Nudity,price_monetization,criticism,390,5608,0.0695435093
+Nudity,price_monetization,praise,426,5608,0.0759629101
+Nudity,story_characters,criticism,912,5608,0.1626248217
+Nudity,story_characters,praise,1232,5608,0.2196861626
+Nudity,support_updates,criticism,20,5608,0.0035663338
+Nudity,support_updates,praise,20,5608,0.0035663338
+Nudity,visuals,criticism,290,5608,0.0517118402
+Nudity,visuals,praise,629,5608,0.1121611983
+Photo Editing,audio,criticism,341,113653,0.0030003607
+Photo Editing,audio,praise,596,113653,0.0052440323
+Photo Editing,community_moderation,criticism,3947,113653,0.0347285157
+Photo Editing,community_moderation,praise,2977,113653,0.0261937652
+Photo Editing,content_replayability,criticism,1118,113653,0.0098369599
+Photo Editing,content_replayability,praise,4506,113653,0.0396469957
+Photo Editing,difficulty_balance,criticism,245,113653,0.0021556844
+Photo Editing,difficulty_balance,praise,98,113653,0.0008622738
+Photo Editing,gameplay,criticism,1628,113653,0.0143243029
+Photo Editing,gameplay,praise,4626,113653,0.0407028411
+Photo Editing,interface_accessibility,criticism,455,113653,0.0040034139
+Photo Editing,interface_accessibility,praise,1483,113653,0.0130484897
+Photo Editing,multiplayer_online,criticism,66,113653,0.0005807150
+Photo Editing,multiplayer_online,praise,70,113653,0.0006159098
+Photo Editing,other,criticism,2162,113653,0.0190228151
+Photo Editing,other,praise,5188,113653,0.0456477172
+Photo Editing,overall,criticism,2045,113653,0.0179933658
+Photo Editing,overall,praise,23705,113653,0.2085734648
+Photo Editing,performance_stability,criticism,5169,113653,0.0454805416
+Photo Editing,performance_stability,praise,3567,113653,0.0313850052
+Photo Editing,price_monetization,criticism,2441,113653,0.0214776557
+Photo Editing,price_monetization,praise,10806,113653,0.0950788805
+Photo Editing,story_characters,criticism,1587,113653,0.0139635557
+Photo Editing,story_characters,praise,3237,113653,0.0284814303
+Photo Editing,support_updates,criticism,104,113653,0.0009150660
+Photo Editing,support_updates,praise,165,113653,0.0014517875
+Photo Editing,visuals,criticism,3213,113653,0.0282702612
+Photo Editing,visuals,praise,21702,113653,0.1909496450
+RPG,audio,criticism,81151,9739691,0.0083319892
+RPG,audio,praise,288821,9739691,0.0296540209
+RPG,community_moderation,criticism,438332,9739691,0.0450047132
+RPG,community_moderation,praise,235905,9739691,0.0242209943
+RPG,content_replayability,criticism,388540,9739691,0.0398924360
+RPG,content_replayability,praise,829698,9739691,0.0851873021
+RPG,difficulty_balance,criticism,389976,9739691,0.0400398740
+RPG,difficulty_balance,praise,157060,9739691,0.0161257683
+RPG,gameplay,criticism,1408425,9739691,0.1446067437
+RPG,gameplay,praise,2737910,9739691,0.2811085074
+RPG,interface_accessibility,criticism,56707,9739691,0.0058222586
+RPG,interface_accessibility,praise,17661,9739691,0.0018133019
+RPG,multiplayer_online,criticism,162245,9739691,0.0166581260
+RPG,multiplayer_online,praise,131283,9739691,0.0134791751
+RPG,other,criticism,119989,9739691,0.0123195900
+RPG,other,praise,122110,9739691,0.0125373587
+RPG,overall,criticism,614707,9739691,0.0631136039
+RPG,overall,praise,2989918,9739691,0.3069828396
+RPG,performance_stability,criticism,927726,9739691,0.0952520978
+RPG,performance_stability,praise,228818,9739691,0.0234933531
+RPG,price_monetization,criticism,471992,9739691,0.0484606750
+RPG,price_monetization,praise,454839,9739691,0.0466995308
+RPG,story_characters,criticism,532766,9739691,0.0547005033
+RPG,story_characters,praise,1617681,9739691,0.1660916142
+RPG,support_updates,criticism,64669,9739691,0.0066397384
+RPG,support_updates,praise,79203,9739691,0.0081319828
+RPG,visuals,criticism,181005,9739691,0.0185842651
+RPG,visuals,praise,657120,9739691,0.0674682595
+Racing,audio,criticism,11978,957089,0.0125150326
+Racing,audio,praise,21301,957089,0.0222560284
+Racing,community_moderation,criticism,49495,957089,0.0517141039
+Racing,community_moderation,praise,24266,957089,0.0253539639
+Racing,content_replayability,criticism,30621,957089,0.0319938898
+Racing,content_replayability,praise,48779,957089,0.0509660021
+Racing,difficulty_balance,criticism,28902,957089,0.0301978186
+Racing,difficulty_balance,praise,11006,957089,0.0114994530
+Racing,gameplay,criticism,137287,957089,0.1434422504
+Racing,gameplay,praise,281685,957089,0.2943143219
+Racing,interface_accessibility,criticism,6794,957089,0.0070986084
+Racing,interface_accessibility,praise,2015,957089,0.0021053423
+Racing,multiplayer_online,criticism,25601,957089,0.0267488186
+Racing,multiplayer_online,praise,16719,957089,0.0174685949
+Racing,other,criticism,11657,957089,0.0121796406
+Racing,other,praise,10305,957089,0.0107670238
+Racing,overall,criticism,57190,957089,0.0597541086
+Racing,overall,praise,245893,957089,0.2569175907
+Racing,performance_stability,criticism,86656,957089,0.0905412140
+Racing,performance_stability,praise,20036,957089,0.0209343123
+Racing,price_monetization,criticism,51909,957089,0.0542363354
+Racing,price_monetization,praise,42945,957089,0.0448704352
+Racing,story_characters,criticism,23911,957089,0.0249830476
+Racing,story_characters,praise,44332,957089,0.0463196213
+Racing,support_updates,criticism,5442,957089,0.0056859916
+Racing,support_updates,praise,5452,957089,0.0056964399
+Racing,visuals,criticism,17082,957089,0.0178478699
+Racing,visuals,praise,55732,957089,0.0582307393
+Sexual Content,audio,criticism,119,4321,0.0275399213
+Sexual Content,audio,praise,206,4321,0.0476741495
+Sexual Content,community_moderation,criticism,301,4321,0.0696598010
+Sexual Content,community_moderation,praise,85,4321,0.0196713724
+Sexual Content,content_replayability,criticism,260,4321,0.0601712567
+Sexual Content,content_replayability,praise,248,4321,0.0573941217
+Sexual Content,difficulty_balance,criticism,176,4321,0.0407313122
+Sexual Content,difficulty_balance,praise,62,4321,0.0143485304
+Sexual Content,gameplay,criticism,792,4321,0.1832909049
+Sexual Content,gameplay,praise,846,4321,0.1957880120
+Sexual Content,interface_accessibility,criticism,52,4321,0.0120342513
+Sexual Content,interface_accessibility,praise,15,4321,0.0034714187
+Sexual Content,multiplayer_online,criticism,29,4321,0.0067114094
+Sexual Content,multiplayer_online,praise,9,4321,0.0020828512
+Sexual Content,other,criticism,112,4321,0.0259199259
+Sexual Content,other,praise,97,4321,0.0224485073
+Sexual Content,overall,criticism,425,4321,0.0983568618
+Sexual Content,overall,praise,1000,4321,0.2314279102
+Sexual Content,performance_stability,criticism,414,4321,0.0958111548
+Sexual Content,performance_stability,praise,51,4321,0.0118028234
+Sexual Content,price_monetization,criticism,223,4321,0.0516084240
+Sexual Content,price_monetization,praise,260,4321,0.0601712567
+Sexual Content,story_characters,criticism,615,4321,0.1423281648
+Sexual Content,story_characters,praise,999,4321,0.2311964823
+Sexual Content,support_updates,criticism,13,4321,0.0030085628
+Sexual Content,support_updates,praise,15,4321,0.0034714187
+Sexual Content,visuals,criticism,175,4321,0.0404998843
+Sexual Content,visuals,praise,355,4321,0.0821569081
+Short,audio,criticism,0,1,0.0000000000
+Short,audio,praise,0,1,0.0000000000
+Short,community_moderation,criticism,0,1,0.0000000000
+Short,community_moderation,praise,0,1,0.0000000000
+Short,content_replayability,criticism,0,1,0.0000000000
+Short,content_replayability,praise,0,1,0.0000000000
+Short,difficulty_balance,criticism,0,1,0.0000000000
+Short,difficulty_balance,praise,0,1,0.0000000000
+Short,gameplay,criticism,0,1,0.0000000000
+Short,gameplay,praise,0,1,0.0000000000
+Short,interface_accessibility,criticism,0,1,0.0000000000
+Short,interface_accessibility,praise,0,1,0.0000000000
+Short,multiplayer_online,criticism,0,1,0.0000000000
+Short,multiplayer_online,praise,0,1,0.0000000000
+Short,other,criticism,0,1,0.0000000000
+Short,other,praise,0,1,0.0000000000
+Short,overall,criticism,0,1,0.0000000000
+Short,overall,praise,1,1,1.0000000000
+Short,performance_stability,criticism,0,1,0.0000000000
+Short,performance_stability,praise,0,1,0.0000000000
+Short,price_monetization,criticism,0,1,0.0000000000
+Short,price_monetization,praise,0,1,0.0000000000
+Short,story_characters,criticism,0,1,0.0000000000
+Short,story_characters,praise,0,1,0.0000000000
+Short,support_updates,criticism,0,1,0.0000000000
+Short,support_updates,praise,0,1,0.0000000000
+Short,visuals,criticism,0,1,0.0000000000
+Short,visuals,praise,0,1,0.0000000000
+Simulation,audio,criticism,57008,7730537,0.0073743907
+Simulation,audio,praise,141969,7730537,0.0183647009
+Simulation,community_moderation,criticism,354535,7730537,0.0458616264
+Simulation,community_moderation,praise,236441,7730537,0.0305853267
+Simulation,content_replayability,criticism,331109,7730537,0.0428313065
+Simulation,content_replayability,praise,604142,7730537,0.0781500690
+Simulation,difficulty_balance,criticism,275258,7730537,0.0356065821
+Simulation,difficulty_balance,praise,105963,7730537,0.0137070685
+Simulation,gameplay,criticism,1126574,7730537,0.1457303678
+Simulation,gameplay,praise,2194767,7730537,0.2839087375
+Simulation,interface_accessibility,criticism,48478,7730537,0.0062709744
+Simulation,interface_accessibility,praise,16045,7730537,0.0020755350
+Simulation,multiplayer_online,criticism,116112,7730537,0.0150199139
+Simulation,multiplayer_online,praise,105139,7730537,0.0136004782
+Simulation,other,criticism,95759,7730537,0.0123871084
+Simulation,other,praise,100309,7730537,0.0129756833
+Simulation,overall,criticism,438665,7730537,0.0567444409
+Simulation,overall,praise,2141955,7730537,0.2770771293
+Simulation,performance_stability,criticism,641974,7730537,0.0830439076
+Simulation,performance_stability,praise,143171,7730537,0.0185201882
+Simulation,price_monetization,criticism,383044,7730537,0.0495494686
+Simulation,price_monetization,praise,323779,7730537,0.0418831189
+Simulation,story_characters,criticism,300026,7730537,0.0388104992
+Simulation,story_characters,praise,800398,7730537,0.1035371799
+Simulation,support_updates,criticism,51121,7730537,0.0066128653
+Simulation,support_updates,praise,76043,7730537,0.0098367035
+Simulation,visuals,criticism,119813,7730537,0.0154986646
+Simulation,visuals,praise,413977,7730537,0.0535508723
+Software Training,audio,criticism,121,8987,0.0134638923
+Software Training,audio,praise,123,8987,0.0136864360
+Software Training,community_moderation,criticism,571,8987,0.0635362190
+Software Training,community_moderation,praise,411,8987,0.0457327250
+Software Training,content_replayability,criticism,366,8987,0.0407254924
+Software Training,content_replayability,praise,593,8987,0.0659841994
+Software Training,difficulty_balance,criticism,131,8987,0.0145766107
+Software Training,difficulty_balance,praise,22,8987,0.0024479804
+Software Training,gameplay,criticism,916,8987,0.1019250028
+Software Training,gameplay,praise,1732,8987,0.1927228219
+Software Training,interface_accessibility,criticism,170,8987,0.0189162123
+Software Training,interface_accessibility,praise,336,8987,0.0373873373
+Software Training,multiplayer_online,criticism,51,8987,0.0056748637
+Software Training,multiplayer_online,praise,30,8987,0.0033381551
+Software Training,other,criticism,203,8987,0.0225881829
+Software Training,other,praise,315,8987,0.0350506287
+Software Training,overall,criticism,406,8987,0.0451763659
+Software Training,overall,praise,1516,8987,0.1686881050
+Software Training,performance_stability,criticism,1826,8987,0.2031823745
+Software Training,performance_stability,praise,815,8987,0.0906865472
+Software Training,price_monetization,criticism,883,8987,0.0982530322
+Software Training,price_monetization,praise,848,8987,0.0943585179
+Software Training,story_characters,criticism,128,8987,0.0142427951
+Software Training,story_characters,praise,156,8987,0.0173584066
+Software Training,support_updates,criticism,155,8987,0.0172471348
+Software Training,support_updates,praise,214,8987,0.0238121731
+Software Training,visuals,criticism,223,8987,0.0248136197
+Software Training,visuals,praise,384,8987,0.0427283854
+Sports,audio,criticism,10531,1183174,0.0089006351
+Sports,audio,praise,18981,1183174,0.0160424418
+Sports,community_moderation,criticism,94801,1183174,0.0801243097
+Sports,community_moderation,praise,43248,1183174,0.0365525274
+Sports,content_replayability,criticism,39579,1183174,0.0334515464
+Sports,content_replayability,praise,51549,1183174,0.0435684016
+Sports,difficulty_balance,criticism,35029,1183174,0.0296059582
+Sports,difficulty_balance,praise,12305,1183174,0.0103999919
+Sports,gameplay,criticism,169341,1183174,0.1431243418
+Sports,gameplay,praise,304602,1183174,0.2574448052
+Sports,interface_accessibility,criticism,7631,1183174,0.0064496008
+Sports,interface_accessibility,praise,2351,1183174,0.0019870281
+Sports,multiplayer_online,criticism,37561,1183174,0.0317459647
+Sports,multiplayer_online,praise,22952,1183174,0.0193986683
+Sports,other,criticism,14893,1183174,0.0125873287
+Sports,other,praise,12003,1183174,0.0101447463
+Sports,overall,criticism,81870,1183174,0.0691952325
+Sports,overall,praise,284961,1183174,0.2408445419
+Sports,performance_stability,criticism,107331,1183174,0.0907144680
+Sports,performance_stability,praise,19837,1183174,0.0167659195
+Sports,price_monetization,criticism,74302,1183174,0.0627988783
+Sports,price_monetization,praise,45436,1183174,0.0384017904
+Sports,story_characters,criticism,29979,1183174,0.0253377779
+Sports,story_characters,praise,50205,1183174,0.0424324740
+Sports,support_updates,criticism,8217,1183174,0.0069448788
+Sports,support_updates,praise,5853,1183174,0.0049468633
+Sports,visuals,criticism,17340,1183174,0.0146554945
+Sports,visuals,praise,55054,1183174,0.0465307723
+Strategy,audio,criticism,47944,6576545,0.0072901501
+Strategy,audio,praise,130946,6576545,0.0199110627
+Strategy,community_moderation,criticism,269378,6576545,0.0409604131
+Strategy,community_moderation,praise,167761,6576545,0.0255089869
+Strategy,content_replayability,criticism,291552,6576545,0.0443320923
+Strategy,content_replayability,praise,557802,6576545,0.0848168757
+Strategy,difficulty_balance,criticism,319297,6576545,0.0485508728
+Strategy,difficulty_balance,praise,129416,6576545,0.0196784178
+Strategy,gameplay,criticism,1066623,6576545,0.1621859198
+Strategy,gameplay,praise,2101958,6576545,0.3196143264
+Strategy,interface_accessibility,criticism,50512,6576545,0.0076806287
+Strategy,interface_accessibility,praise,16406,6576545,0.0024946229
+Strategy,multiplayer_online,criticism,115050,6576545,0.0174939881
+Strategy,multiplayer_online,praise,92222,6576545,0.0140228646
+Strategy,other,criticism,77717,6576545,0.0118172992
+Strategy,other,praise,80306,6576545,0.0122109710
+Strategy,overall,criticism,383871,6576545,0.0583697063
+Strategy,overall,praise,1847563,6576545,0.2809321612
+Strategy,performance_stability,criticism,544612,6576545,0.0828112634
+Strategy,performance_stability,praise,124274,6576545,0.0188965483
+Strategy,price_monetization,criticism,354240,6576545,0.0538641490
+Strategy,price_monetization,praise,311678,6576545,0.0473923618
+Strategy,story_characters,criticism,268679,6576545,0.0408541263
+Strategy,story_characters,praise,731522,6576545,0.1112319615
+Strategy,support_updates,criticism,45132,6576545,0.0068625699
+Strategy,support_updates,praise,65732,6576545,0.0099949137
+Strategy,visuals,criticism,106189,6576545,0.0161466241
+Strategy,visuals,praise,344425,6576545,0.0523717241
+Tutorial,audio,criticism,0,1,0.0000000000
+Tutorial,audio,praise,0,1,0.0000000000
+Tutorial,community_moderation,criticism,0,1,0.0000000000
+Tutorial,community_moderation,praise,0,1,0.0000000000
+Tutorial,content_replayability,criticism,0,1,0.0000000000
+Tutorial,content_replayability,praise,0,1,0.0000000000
+Tutorial,difficulty_balance,criticism,0,1,0.0000000000
+Tutorial,difficulty_balance,praise,0,1,0.0000000000
+Tutorial,gameplay,criticism,0,1,0.0000000000
+Tutorial,gameplay,praise,0,1,0.0000000000
+Tutorial,interface_accessibility,criticism,0,1,0.0000000000
+Tutorial,interface_accessibility,praise,0,1,0.0000000000
+Tutorial,multiplayer_online,criticism,0,1,0.0000000000
+Tutorial,multiplayer_online,praise,0,1,0.0000000000
+Tutorial,other,criticism,0,1,0.0000000000
+Tutorial,other,praise,0,1,0.0000000000
+Tutorial,overall,criticism,0,1,0.0000000000
+Tutorial,overall,praise,1,1,1.0000000000
+Tutorial,performance_stability,criticism,0,1,0.0000000000
+Tutorial,performance_stability,praise,0,1,0.0000000000
+Tutorial,price_monetization,criticism,0,1,0.0000000000
+Tutorial,price_monetization,praise,0,1,0.0000000000
+Tutorial,story_characters,criticism,0,1,0.0000000000
+Tutorial,story_characters,praise,0,1,0.0000000000
+Tutorial,support_updates,criticism,0,1,0.0000000000
+Tutorial,support_updates,praise,0,1,0.0000000000
+Tutorial,visuals,criticism,0,1,0.0000000000
+Tutorial,visuals,praise,0,1,0.0000000000
+Utilities,audio,criticism,1963,175723,0.0111709907
+Utilities,audio,praise,2890,175723,0.0164463388
+Utilities,community_moderation,criticism,8683,175723,0.0494129966
+Utilities,community_moderation,praise,6528,175723,0.0371493771
+Utilities,content_replayability,criticism,2547,175723,0.0144944031
+Utilities,content_replayability,praise,6552,175723,0.0372859557
+Utilities,difficulty_balance,criticism,676,175723,0.0038469637
+Utilities,difficulty_balance,praise,198,175723,0.0011267734
+Utilities,gameplay,criticism,4689,175723,0.0266840425
+Utilities,gameplay,praise,11892,175723,0.0676746926
+Utilities,interface_accessibility,criticism,1604,175723,0.0091280026
+Utilities,interface_accessibility,praise,3265,175723,0.0185803793
+Utilities,multiplayer_online,criticism,405,175723,0.0023047637
+Utilities,multiplayer_online,praise,324,175723,0.0018438110
+Utilities,other,criticism,3312,175723,0.0188478458
+Utilities,other,praise,6972,175723,0.0396760811
+Utilities,overall,criticism,4065,175723,0.0231329991
+Utilities,overall,praise,33427,175723,0.1902255254
+Utilities,performance_stability,criticism,15378,175723,0.0875127331
+Utilities,performance_stability,praise,9871,175723,0.0561736369
+Utilities,price_monetization,criticism,6111,175723,0.0347763241
+Utilities,price_monetization,praise,14978,175723,0.0852364232
+Utilities,story_characters,criticism,2085,175723,0.0118652652
+Utilities,story_characters,praise,4158,175723,0.0236622411
+Utilities,support_updates,criticism,686,175723,0.0039038714
+Utilities,support_updates,praise,851,175723,0.0048428493
+Utilities,visuals,criticism,4137,175723,0.0235427349
+Utilities,visuals,praise,23644,175723,0.1345526767
+Video Production,audio,criticism,376,55252,0.0068051835
+Video Production,audio,praise,380,55252,0.0068775791
+Video Production,community_moderation,criticism,2623,55252,0.0474733946
+Video Production,community_moderation,praise,2154,55252,0.0389850141
+Video Production,content_replayability,criticism,1067,55252,0.0193115181
+Video Production,content_replayability,praise,2680,55252,0.0485050315
+Video Production,difficulty_balance,criticism,1101,55252,0.0199268805
+Video Production,difficulty_balance,praise,232,55252,0.0041989430
+Video Production,gameplay,criticism,4461,55252,0.0807391588
+Video Production,gameplay,praise,7784,55252,0.1408817780
+Video Production,interface_accessibility,criticism,695,55252,0.0125787302
+Video Production,interface_accessibility,praise,976,55252,0.0176645189
+Video Production,multiplayer_online,criticism,124,55252,0.0022442627
+Video Production,multiplayer_online,praise,47,55252,0.0008506479
+Video Production,other,criticism,1049,55252,0.0189857381
+Video Production,other,praise,1973,55252,0.0357091146
+Video Production,overall,criticism,2208,55252,0.0399623543
+Video Production,overall,praise,9894,55252,0.1790704409
+Video Production,performance_stability,criticism,6684,55252,0.1209729965
+Video Production,performance_stability,praise,1891,55252,0.0342250054
+Video Production,price_monetization,criticism,2131,55252,0.0385687396
+Video Production,price_monetization,praise,3352,55252,0.0606674871
+Video Production,story_characters,criticism,1035,55252,0.0187323536
+Video Production,story_characters,praise,2177,55252,0.0394012886
+Video Production,support_updates,criticism,315,55252,0.0057011511
+Video Production,support_updates,praise,331,55252,0.0059907334
+Video Production,visuals,criticism,961,55252,0.0173930355
+Video Production,visuals,praise,3330,55252,0.0602693115
+Violent,audio,criticism,514,15748,0.0326390653
+Violent,audio,praise,546,15748,0.0346710693
+Violent,community_moderation,criticism,864,15748,0.0548641097
+Violent,community_moderation,praise,292,15748,0.0185420371
+Violent,content_replayability,criticism,1097,15748,0.0696596393
+Violent,content_replayability,praise,895,15748,0.0568326137
+Violent,difficulty_balance,criticism,811,15748,0.0514986030
+Violent,difficulty_balance,praise,225,15748,0.0142875286
+Violent,gameplay,criticism,4191,15748,0.2661290323
+Violent,gameplay,praise,3782,15748,0.2401574803
+Violent,interface_accessibility,criticism,225,15748,0.0142875286
+Violent,interface_accessibility,praise,26,15748,0.0016510033
+Violent,multiplayer_online,criticism,355,15748,0.0225425451
+Violent,multiplayer_online,praise,109,15748,0.0069215138
+Violent,other,criticism,324,15748,0.0205740411
+Violent,other,praise,221,15748,0.0140335281
+Violent,overall,criticism,1873,15748,0.1189357379
+Violent,overall,praise,3374,15748,0.2142494285
+Violent,performance_stability,criticism,2049,15748,0.1301117602
+Violent,performance_stability,praise,316,15748,0.0200660401
+Violent,price_monetization,criticism,1205,15748,0.0765176530
+Violent,price_monetization,praise,1198,15748,0.0760731521
+Violent,story_characters,criticism,1343,15748,0.0852806706
+Violent,story_characters,praise,1868,15748,0.1186182372
+Violent,support_updates,criticism,158,15748,0.0100330201
+Violent,support_updates,praise,112,15748,0.0071120142
+Violent,visuals,criticism,925,15748,0.0587376175
+Violent,visuals,praise,1189,15748,0.0755016510
+Web Publishing,audio,criticism,147,17897,0.0082136671
+Web Publishing,audio,praise,149,17897,0.0083254177
+Web Publishing,community_moderation,criticism,1023,17897,0.0571604179
+Web Publishing,community_moderation,praise,1287,17897,0.0719114935
+Web Publishing,content_replayability,criticism,923,17897,0.0515728893
+Web Publishing,content_replayability,praise,1799,17897,0.1005196402
+Web Publishing,difficulty_balance,criticism,263,17897,0.0146952003
+Web Publishing,difficulty_balance,praise,76,17897,0.0042465218
+Web Publishing,gameplay,criticism,1490,17897,0.0832541767
+Web Publishing,gameplay,praise,4341,17897,0.2425546181
+Web Publishing,interface_accessibility,criticism,259,17897,0.0144716992
+Web Publishing,interface_accessibility,praise,602,17897,0.0336369224
+Web Publishing,multiplayer_online,criticism,43,17897,0.0024026373
+Web Publishing,multiplayer_online,praise,30,17897,0.0016762586
+Web Publishing,other,criticism,395,17897,0.0220707381
+Web Publishing,other,praise,749,17897,0.0418505895
+Web Publishing,overall,criticism,642,17897,0.0358719338
+Web Publishing,overall,praise,3450,17897,0.1927697379
+Web Publishing,performance_stability,criticism,2085,17897,0.1164999721
+Web Publishing,performance_stability,praise,895,17897,0.0500083813
+Web Publishing,price_monetization,criticism,1855,17897,0.1036486562
+Web Publishing,price_monetization,praise,1746,17897,0.0975582500
+Web Publishing,story_characters,criticism,317,17897,0.0177124658
+Web Publishing,story_characters,praise,1023,17897,0.0571604179
+Web Publishing,support_updates,criticism,230,17897,0.0128513159
+Web Publishing,support_updates,praise,240,17897,0.0134100687
+Web Publishing,visuals,criticism,300,17897,0.0167625859
+Web Publishing,visuals,praise,616,17897,0.0344191764

@@ -1,0 +1,18 @@
+{
+  "distinct_nonempty_input_reviews": 39474916,
+  "elapsed_seconds": 296296,
+  "english_source_rows": 51544612,
+  "genre_tag_count": 33,
+  "overall_review_denominator": 37820420,
+  "records_with_any_aspect": 34228666,
+  "records_with_specific_aspects": 25711822,
+  "sample_findings": {
+    "adventure_story_praise_share": 0.1796145752,
+    "gameplay_criticism_share": 0.1392621499,
+    "gameplay_praise_share": 0.2626284425,
+    "mmo_community_criticism_share": 0.1002501674
+  },
+  "snapshot": "2026-12-06T12:12:46-05:00",
+  "structured_reviews_analyzed": 37820420,
+  "total_accelerator_hours": 942.994884
+}

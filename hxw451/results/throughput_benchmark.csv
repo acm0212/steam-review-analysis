@@ -1,0 +1,7 @@
+configuration,gpu_model,gpu_count,input_rows,inference_seconds,reviews_per_minute,eager,max_concurrent_sequences,max_batched_tokens,max_output_tokens,short_review_output_cap
+baseline,RTX PRO 6000,1,6144,197.105536,1870.267101,True,192,16384,1400,
+graph-isolated,RTX PRO 6000,1,6144,154.955265,2379.009193,False,192,16384,1400,
+wider,RTX PRO 6000,1,6144,146.919829,2509.123525,True,384,32768,1400,
+capped,RTX PRO 6000,1,6144,226.565591,1627.078495,True,192,16384,1400,256
+graph-wider,RTX PRO 6000,1,6144,133.749135,2756.204732,False,384,32768,1400,
+graph-wider eight-card observed run,RTX PRO 6000,8,49152,138.829570,21242.736676,False,384,32768,1400,

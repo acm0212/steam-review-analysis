@@ -1,0 +1,23 @@
+{
+  "dropped_direct_author_identifier": "author_steamid",
+  "english_source_rows": 51544612,
+  "game_dataset": {
+    "repo": "Z02Z/steam-games-dataset",
+    "revision": "c1e95bcf8f04ad4223b2d21e4cdd9e527efd27cd"
+  },
+  "game_metadata_matched": 49188253,
+  "game_metadata_unmatched": 2356359,
+  "join_key": "appid",
+  "merged_csv": {
+    "bytes": 8341538289,
+    "name": "steam_reviews_merged_english.csv.gz",
+    "rows": 51544612,
+    "sha256": "45b3715ddaff9e6682bb0998c9eb452370152ebcbab19880ce3eb52768780eed"
+  },
+  "review_dataset": {
+    "repo": "adde023/steam-reviews",
+    "revision": "d0ec12b33dffb8109b683b2e07780e2fc6b97187"
+  },
+  "reviews_missing_genres": 2523055,
+  "source_rows_all_languages": 113883717
+}

@@ -1,0 +1,4 @@
+stage,models,accelerator_hours,records_added
+1,Qwen3-1.7B,416.559587,31538327
+2,Qwen3-4B,253.060022,4868474
+3,"Qwen3-8B, Qwen3-4B",273.375276,1413619
