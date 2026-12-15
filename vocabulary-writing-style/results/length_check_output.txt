@@ -1,0 +1,35 @@
+sample reviews: 257,720 | scored: 83,284 (32.3%)
+
+MEAN OF EACH METRIC BY REVIEW LENGTH (scored reviews)
+         share_of_scored  avg_word_len  uncommon_ratio  fk_grade   mattr
+len_bin                                                                 
+25-34             0.2000        4.2432          0.0522    6.5096  0.8952
+35-49             0.1889        4.2466          0.0512    6.5903  0.8946
+50-74             0.1846        4.2625          0.0516    6.9853  0.8956
+75-124            0.1800        4.2761          0.0513    7.5294  0.8958
+125+              0.2464        4.3321          0.0539    8.3969  0.8965
+
+Spearman rho between n_words and each metric (scored reviews):
+  avg_word_len    rho = +0.117  (n = 83,284)
+  uncommon_ratio  rho = +0.086  (n = 83,284)
+  fk_grade        rho = +0.269  (n = 79,580)
+  mattr           rho = -0.033  (n = 83,284)
+
+GENRE COMPOSITE: unadjusted vs length-adjusted (sample; scores in SD units)
+                       scored_in_sample  median_n_words  composite_unadj  composite_adj  approx_se  rank_unadj  rank_adj  full_data_d
+genre                                                                                                                                
+Strategy                          16309            65.0            0.033          0.032      0.008         1.0       1.0        0.024
+RPG                               23657            66.0            0.016          0.011      0.007         2.0       2.0        0.022
+Adventure                         33817            65.0           -0.005         -0.009      0.005         3.0       4.0       -0.001
+Action                            47457            62.0           -0.007         -0.007      0.005         4.0       3.0       -0.004
+Indie                             35911            62.0           -0.013         -0.013      0.005         5.0       5.0       -0.019
+Simulation                        17024            62.0           -0.025         -0.027      0.008         6.0       6.0       -0.033
+Casual                            10832            58.0           -0.053         -0.047      0.010         7.0       7.0       -0.067
+Massively Multiplayer              7203            62.0           -0.057         -0.063      0.012         8.0       9.0       -0.048
+Free To Play                      11342            54.0           -0.072         -0.062      0.009         9.0       8.0       -0.073
+Sports                             2235            59.0           -0.081         -0.075      0.021        10.0      10.0       -0.076
+Racing                             1841            58.0           -0.096         -0.093      0.023        11.0      11.0       -0.072
+
+Spearman: sample unadjusted vs full-data d      = 0.964
+Spearman: unadjusted vs length-adjusted ranking = 0.982  (11 genres)
+Differences smaller than about 2 x approx_se are within sampling noise.

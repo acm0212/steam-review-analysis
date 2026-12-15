@@ -1,0 +1,28 @@
+COVERAGE BY SETTING (shares of all reviews, except the last column)
+  tag  reviews  at_or_above_cutoff  scored  dropped_non_english
+ full 51544612              0.3259  0.3237               0.0066
+cut50 51544612              0.1984  0.1973               0.0056
+cut15 51544612              0.4373  0.4333               0.0091
+
+COMPOSITE d BY CUTOFF (main genres)
+                        full  cut50  cut15  rank_full  rank_cut50  rank_cut15
+genre                                                                        
+Strategy               0.024  0.026  0.026        1.0         1.0         1.0
+RPG                    0.022  0.023  0.021        2.0         2.0         2.0
+Adventure             -0.001 -0.005  0.002        3.0         4.0         3.0
+Action                -0.004 -0.004 -0.006        4.0         3.0         4.0
+Indie                 -0.019 -0.024 -0.014        5.0         5.0         5.0
+Simulation            -0.033 -0.042 -0.022        6.0         6.0         6.0
+Massively Multiplayer -0.048 -0.068 -0.035        7.0         7.0         7.0
+Casual                -0.067 -0.078 -0.055        8.0         8.0         8.0
+Racing                -0.072 -0.081 -0.064        9.0         9.0         9.0
+Free To Play          -0.073 -0.086 -0.065       10.0        10.0        10.0
+Sports                -0.076 -0.087 -0.068       11.0        11.0        11.0
+Spearman rho, full (25 words) vs cut50: 0.991  (p = 3.76e-09, 11 genres)
+Spearman rho, full (25 words) vs cut15: 1.000  (p = 0, 11 genres)
+
+Per-metric rank agreement with the 25-word run:
+  avg_word_len    vs cut50 = 1.000   vs cut15 = 0.982
+  uncommon_ratio  vs cut50 = 0.973   vs cut15 = 0.991
+  fk_grade        vs cut50 = 0.945   vs cut15 = 0.982
+  mattr           vs cut50 = 0.955   vs cut15 = 0.927

@@ -1,0 +1,133 @@
+reviews counted: 51,544,612 | expected: 51,544,612 -> OK
+reviews with >= 25 words : 16,797,351 (32.6% of all)
+dropped as non-English   : 110,478 (0.66% of long reviews)
+scored                   : 16,686,873 (32.4% of all)
+FK computed              : 95.6% of scored reviews
+
+OVERALL (each review counted once)
+                   mean        sd
+n_words         41.8682  418.7140
+avg_word_len     4.2745    0.4563
+avg_sent_len    18.8398   21.5312
+fk_grade         7.2445    3.0758
+uncommon_ratio   0.0524    0.0378
+oov_ratio        0.0052    0.0137
+mattr            0.8954    0.0531
+caps_ratio       0.0390    0.0690
+voted_up         0.8600    0.3469
+
+MAIN GENRES: effect size d vs overall (higher = more complex writing), sorted by composite
+                        n_reviews     scored  scored_share  avg_word_len_d  uncommon_ratio_d  fk_grade_d  mattr_d  composite_d
+genre                                                                                                                         
+Strategy                8658742.0  3276947.0         0.378           0.041            -0.022       0.036    0.043        0.024
+RPG                    12916694.0  4768997.0         0.369           0.004             0.055       0.010    0.020        0.022
+Adventure              19063074.0  6811130.0         0.357           0.019            -0.031       0.008   -0.000       -0.001
+Action                 31772358.0  9518987.0         0.300          -0.020             0.011      -0.008    0.000       -0.004
+Indie                  21251116.0  7218876.0         0.340           0.021            -0.083      -0.007   -0.007       -0.019
+Simulation             10380364.0  3435777.0         0.331          -0.032            -0.097      -0.005    0.003       -0.033
+Massively Multiplayer   4793274.0  1440504.0         0.301          -0.162             0.014      -0.055    0.010       -0.048
+Casual                  7526152.0  2193799.0         0.291          -0.045            -0.118      -0.057   -0.046       -0.067
+Racing                  1383207.0   363333.0         0.263          -0.107            -0.088      -0.078   -0.015       -0.072
+Free To Play           10178647.0  2231331.0         0.219          -0.162            -0.015      -0.067   -0.049       -0.073
+Sports                  1698731.0   437170.0         0.257          -0.099            -0.124      -0.093    0.011       -0.076
+
+MAIN GENRES: raw means
+                       avg_word_len  uncommon_ratio  fk_grade   mattr  oov_ratio  avg_sent_len  n_words  voted_up
+genre                                                                                                            
+Strategy                     4.2934          0.0515    7.3551  0.8977     0.0050       18.4518  48.9244    0.8609
+RPG                          4.2764          0.0544    7.2755  0.8965     0.0050       18.6899  50.3586    0.8655
+Adventure                    4.2832          0.0512    7.2679  0.8954     0.0049       18.6633  46.8546    0.8529
+Action                       4.2654          0.0528    7.2206  0.8954     0.0054       19.1728  39.0279    0.8561
+Indie                        4.2839          0.0492    7.2230  0.8951     0.0052       18.5507  42.6559    0.8896
+Simulation                   4.2597          0.0487    7.2301  0.8956     0.0050       18.8888  41.2382    0.8741
+Massively Multiplayer        4.2004          0.0529    7.0752  0.8960     0.0057       20.0174  38.1034    0.7675
+Casual                       4.2538          0.0479    7.0687  0.8930     0.0051       18.8920  34.9858    0.8778
+Racing                       4.2258          0.0490    7.0033  0.8946     0.0055       19.2598  33.1124    0.8632
+Free To Play                 4.2008          0.0518    7.0375  0.8928     0.0062       20.1024  26.9155    0.8298
+Sports                       4.2296          0.0477    6.9587  0.8960     0.0049       18.9274  31.1244    0.8194
+
+OTHER CATEGORIES (software, content flags; not ranked with games)
+                       n_reviews   scored  scored_share  composite_d
+genre                                                               
+Photo Editing           200642.0  19607.0         0.098        0.161
+Utilities               281511.0  44304.0         0.157        0.116
+Design & Illustration   268110.0  43252.0         0.161        0.113
+Animation & Modeling    276467.0  39005.0         0.141        0.110
+Game Development         36718.0  13491.0         0.367        0.056
+Video Production         71581.0  16530.0         0.231        0.050
+Education                27228.0  10762.0         0.395        0.046
+Web Publishing           21505.0   9440.0         0.439        0.029
+Audio Production         34029.0   6399.0         0.188        0.000
+Violent                  19706.0   9720.0         0.493       -0.068
+Gore                     14791.0   6433.0         0.435       -0.070
+
+KRUSKAL-WALLIS on a 257,720-review sample, single-genre games only
+        metric  groups  reviews     H        p  epsilon_sq
+  avg_word_len       7    15540  54.7 5.36e-10      0.0035
+uncommon_ratio       7    15540 220.9 6.56e-45      0.0142
+      fk_grade       7    14890  31.5 2.03e-05      0.0021
+         mattr       7    15540   5.4 4.90e-01      0.0003
+     oov_ratio       7    15540  12.7 4.78e-02      0.0008
+  avg_sent_len       7    15540   8.5 2.05e-01      0.0005
+
+MEDIANS by single genre (sample)
+            avg_word_len  uncommon_ratio  fk_grade   mattr  oov_ratio  avg_sent_len  n_scored_in_sample
+Strategy          4.2889          0.0488    7.0238  0.9017        0.0       15.2500                2236
+RPG               4.2738          0.0571    6.8310  0.9011        0.0       15.0000                3376
+Action            4.2697          0.0488    6.8670  0.9003        0.0       15.3846                6915
+Simulation        4.2174          0.0469    6.4626  0.9000        0.0       15.0000                 637
+Casual            4.1667          0.0370    6.3414  0.9000        0.0       15.3333                 419
+Adventure         4.3333          0.0432    7.2569  0.8983        0.0       15.5000                1224
+Indie             4.2818          0.0455    6.9056  0.8976        0.0       15.0000                 733
+
+GAME LEVEL: 11,280 games with >= 100 scored reviews
+
+REVIEW-LEVEL vs GAME-LEVEL RANKING (main genres)
+                       review_composite_d  game_composite_z  n_games  rank_review  rank_game
+genre                                                                                       
+Strategy                            0.024             0.037     2407          1.0        2.0
+RPG                                 0.022             0.128     2481          2.0        1.0
+Adventure                          -0.001             0.033     4315          3.0        3.0
+Action                             -0.004             0.001     4697          4.0        4.0
+Indie                              -0.019            -0.027     6340          5.0        5.0
+Simulation                         -0.033            -0.204     2498          6.0        6.0
+Massively Multiplayer              -0.048            -0.465      450          7.0       10.0
+Casual                             -0.067            -0.287     2457          8.0        8.0
+Racing                             -0.072            -0.273      351          9.0        7.0
+Free To Play                       -0.073            -0.539     1232         10.0       11.0
+Sports                             -0.076            -0.342      375         11.0        9.0
+Spearman rho (composite): 0.909  p = 0.000106  over 11 genres
+  avg_word_len    rho = 0.955
+  uncommon_ratio  rho = 0.627
+  fk_grade        rho = 0.918
+  mattr           rho = 0.736
+
+TOP 10 GAMES by composite (>= 500 scored reviews; 4,097 games qualify)
+                                 game            genres  scored_reviews  composite_z  avg_word_len  uncommon_ratio  fk_grade  mattr
+appid                                                                                                                              
+1118310                     RetroArch      Free To Play           922.0        2.135         4.421           0.083     8.814  0.905
+1392840                       1392840               NaN           832.0        1.887         4.435           0.073     8.568  0.908
+274500   Brigador: Up-Armored Edition      Action,Indie          2163.0        1.739         4.505           0.075     8.166  0.902
+1105500           Yakuza 4 Remastered  Action,Adventure           824.0        1.722         4.460           0.074     8.832  0.898
+307580                  Technobabylon   Adventure,Indie           752.0        1.706         4.578           0.059     8.201  0.907
+558990                    Opus Magnum  Indie,Simulation          1521.0        1.670         4.565           0.057     8.394  0.905
+774201                 Heaven's Vault   Adventure,Indie          1227.0        1.645         4.588           0.057     9.072  0.895
+1221250                         NORCO   Adventure,Indie           661.0        1.630         4.517           0.062     8.411  0.905
+1826140                       1826140               NaN           562.0        1.608         4.429           0.079     7.948  0.904
+1639790              Northern Journey         Adventure           888.0        1.603         4.538           0.061     8.337  0.904
+
+BOTTOM 10 GAMES
+                                                     game                                           genres  scored_reviews  composite_z  avg_word_len  uncommon_ratio  fk_grade  mattr
+appid                                                                                                                                                                                 
+1392820    Milk inside a bag of milk inside a bag of milk                                  Adventure,Indie          1896.0       -5.842         4.079           0.033     7.130  0.773
+1241700                There Is No Game: Jam Edition 2015              Adventure,Casual,Free To Play,Indie           567.0       -3.464         4.051           0.029     5.527  0.860
+1703340                 The Stanley Parable: Ultra Deluxe                           Adventure,Casual,Indie          5801.0       -2.752         4.233           0.045     7.992  0.825
+1419170                               My Singing Monsters                   Casual,Simulation,Free To Play          2399.0       -2.563         4.092           0.042     7.292  0.851
+1604000  Milk outside a bag of milk outside a bag of milk                                     Casual,Indie          1141.0       -2.443         4.256           0.045     7.842  0.834
+698780                         Doki Doki Literature Club!                        Casual,Free To Play,Indie         29715.0       -2.332         4.136           0.052     6.447  0.857
+322170                                      Geometry Dash                                     Action,Indie         12546.0       -2.057         4.123           0.032     6.802  0.874
+688130                  Pogostuck: Rage With Your Friends                    Action,Adventure,Casual,Indie           669.0       -2.057         4.129           0.037     6.761  0.871
+253710                                  theHunter Classic  Action,Adventure,Free To Play,Simulation,Sports          6185.0       -2.053         4.058           0.037     6.693  0.877
+250600                                           The Plan                        Casual,Free To Play,Indie          3645.0       -2.047         4.161           0.036     5.791  0.881
+
+Files written to results/analysis/
