@@ -15,12 +15,12 @@ def read_json(path):
 
 def write_json(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + '\n',
-                    encoding='utf-8')
+                    encoding='utf-8', newline='\n')
 
 
 def write_csv(path, columns, rows):
     with path.open('w', newline='', encoding='utf-8') as stream:
-        writer = csv.writer(stream)
+        writer = csv.writer(stream, lineterminator='\n')
         writer.writerow(columns)
         writer.writerows(rows)
 
