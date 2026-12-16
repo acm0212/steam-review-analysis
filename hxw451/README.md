@@ -2,50 +2,52 @@
 
 Haotian Wu (hxw451), CSDS 438
 
-A [Rogue Reaper reviewer](results/example_structured_review.json) wrote “nice gameplay” and “a little bit of optimization problems” in the same sentence. The player recommended the game. I counted both the praise for gameplay and the complaint about performance.
+**Gameplay drew the most praise and the most criticism in all nine genres compared in the report.** Of the 37,820,420 reviews analyzed, 26.3% praised gameplay and 13.9% criticized it. Reviews criticized performance or stability more than four times as often as they praised it (8.5% vs. 2.0%).
 
-## Reproduce the tables
+| Genre | Reviews | Gameplay praise | Story or character praise | Community or moderation criticism |
+| --- | ---: | ---: | ---: | ---: |
+| Action | 22,818,991 | 26.6% | 11.2% | 6.1% |
+| Adventure | 14,302,091 | 26.6% | 18.0% | 5.0% |
+| Massively Multiplayer | 3,411,316 | 22.2% | 5.4% | 10.0% |
+| Strategy | 6,576,545 | 32.0% | 11.1% | 4.1% |
 
-Run this from `hxw451/` with Python 3.10 or later. The script uses only the standard library and runs on a CPU.
+Adventure and Action had nearly equal numbers of reviews praising the story or characters (2,568,864 and 2,565,447). Since Adventure had fewer reviews, its rate was 6.7 percentage points higher before rounding. The share praising gameplay rounded to 26.6% for both genres.
+
+[All 33 genre tags](results/genre_aspects.csv) | [Overall results](results/overall_aspects.csv) | [Summary](results/summary.json)
+
+## How to read the percentages
+
+Each review counts at most once per feature and sentiment. For example, a [Rogue Reaper reviewer](results/example_structured_review.json) recommended the game, praised the gameplay and criticized performance. Both opinions count. The rankings of the 12 features exclude general recommendations and the catch-all `other` category.
+
+In the CSV files, `share = review_count / denominator`. The denominator includes all reviews with valid output in that group, even those with no recorded opinion. A review counts under each of its game's tags, so genre totals overlap. Popular games carry more weight.
+
+## Reproduce the results
+
+From `hxw451/`, run the following command with Python 3.10 or later. It requires only the standard library.
 
 ```bash
 python code/export_snapshot.py
 ```
 
-The script reads the counts and timings saved on December 6, 2026 in [evidence/](evidence/) and rewrites five files in [results/](results/).
+This regenerates the summary, the two feature tables, [GPU hours](results/gpu_timing.csv) and [coverage by model stage](results/annotation_stages.csv) from [saved counts and timings](evidence/). The example review and [throughput measurements](results/throughput_benchmark.csv) are separate observations.
 
-| File | What to look for |
-| --- | --- |
-| [summary.json](results/summary.json) | Review counts before and after deduplication and labeling |
-| [overall_aspects.csv](results/overall_aspects.csv) | Praise and criticism for each feature across all reviews with usable labels |
-| [genre_aspects.csv](results/genre_aspects.csv) | The same counts and proportions for 33 Steam tags |
-| [annotation_stages.csv](results/annotation_stages.csv) | Reviews recovered on each retry and time spent on each pass |
-| [gpu_timing.csv](results/gpu_timing.csv) | Accelerator-hours by GPU model, counting each H100 MIG slice separately |
+## Coverage and computing cost
 
-## Reading the results
+Of 51,544,612 English reviews, 39,474,916 had distinct, nonempty text. Qwen3 produced usable output for 95.8% of those texts. Inference took 82 hours and 18 minutes of elapsed time and about 943 accelerator-hours, counting each H100 MIG slice separately.
 
-Of 51,544,612 English reviews, 39,474,916 had distinct, nonempty text. Qwen3 returned usable results for 37,820,420 of them. The run took 82 hours and 18 minutes. The GPUs and MIG slices logged about 943 accelerator-hours in total.
+On one RTX PRO 6000, enabling CUDA graphs and increasing batch limits raised throughput from 1,870 to 2,756 reviews per minute on the same 6,144 reviews. Eight cards processed 49,152 reviews at a combined 21,243 reviews per minute. These measurements exclude model loading and warm-up.
 
-Across the full sample, 26.3% of reviews praised gameplay and 13.9% criticized it. In the two feature tables, `share` is `review_count / denominator`. For example, 2,568,864 of the 14,302,091 Adventure reviews praised the story or characters (18.0%). For Action, the count was nearly identical, but the denominator was much larger. In that group, 2,565,447 of 22,818,991 reviews (11.2%) praised the story or characters.
+## Run the annotation pipeline
 
-A review counts once per feature and sentiment, even if the reviewer repeats a complaint. The denominator includes reviews where the model found no particular opinion. A game can have several tags, so adding the genre totals will double-count some reviews. Games with more reviews also carry more weight.
+The team joined [English Steam reviews](https://huggingface.co/datasets/adde023/steam-reviews) to [game metadata](https://huggingface.co/datasets/Z02Z/steam-games-dataset) by AppID and removed the author SteamID. [Data provenance](evidence/data_provenance.json) lists the dataset revisions and CSV checksum. Full inference requires the merged CSV and model weights. The review-level outputs are stored separately.
 
-The example review and [throughput benchmark](results/throughput_benchmark.csv) come from the original runs. The export script leaves both files alone. On the same 6,144 reviews, enabling CUDA graphs and increasing the batch limits raised throughput on one RTX PRO 6000 from 1,870 to 2,756 reviews per minute. The eight-card run used 49,152 reviews. Both timings exclude model loading and warm-up.
+The [CSV reader](code/steam_analysis/source_csv.py) restores the review text before hashing. The partitioner keeps the first occurrence of each SHA-256 digest across games. The first byte assigns values 51–255 to [Markov](code/steam_analysis/run_hpc_preflight/) and 0–50 to the [rented GPUs](code/steam_analysis/run_rental_benchmark/). The rental upload requires Paramiko.
 
-## Running the annotation code
+Slurm assigns one [vLLM worker](code/steam_analysis/run_rental_benchmark/production_worker.py) per GPU or MIG slice. The GPU jobs use vLLM 0.10.2 and Transformers 4.55.2 or later in the 4.x series. The [Windows worker](code/local/production.py) uses llama.cpp, `httpx` and `filelock`. Both use the same [feature definitions and quote checks](code/steam_analysis/labeling.py).
 
-The team joined [English Steam reviews](https://huggingface.co/datasets/adde023/steam-reviews) to [game metadata](https://huggingface.co/datasets/Z02Z/steam-games-dataset) by AppID and dropped the author SteamID. [data_provenance.json](evidence/data_provenance.json) lists the dataset revisions and CSV checksum. The merged CSV, model weights and individual review outputs are stored separately.
+### Markov partition
 
-[Source reading](code/steam_analysis/source_csv.py) and [label definitions](code/steam_analysis/labeling.py) are shared across workers. The partitioner hashes the review text with SHA-256 and keeps the first occurrence, even when the same text appears under another game. The first byte of the hash determines where the review goes.
-
-- **51–255** goes to [Markov](code/steam_analysis/run_hpc_preflight/). Slurm starts one [vLLM worker](code/steam_analysis/run_rental_benchmark/production_worker.py) per GPU or MIG slice.
-- **0–50** goes to the [rented GPUs](code/steam_analysis/run_rental_benchmark/) via `upload_production.py`, which uses Paramiko.
-
-The GPU jobs used vLLM 0.10.2 and Transformers 4.55.2 or later in the 4.x series. The [local Windows worker](code/local/production.py) uses llama.cpp, `httpx` and `filelock`.
-
-### First pass on Markov
-
-Set `WORK` to a new absolute path on shared storage and `CSV` to the original compressed CSV. Run the commands below from `hxw451/` in a CPU allocation with enough memory for the hash table. Check the Slurm account, partition, node names and GPU constraints before submitting. The scripts import each other from the job directory.
+Set `WORK` to a new absolute path on shared storage and `CSV` to the original compressed CSV. Check the Slurm account, partition, node names and GPU constraints before submitting. Run from `hxw451/` in a CPU allocation with enough memory for the hash table.
 
 ```bash
 mkdir -p "$WORK"/{logs,locks,inputs,results,trials}
@@ -57,14 +59,14 @@ bash "$WORK/prep_production.slurm" "$WORK" "$CSV"
 bash "$WORK/submit_production_gpus.sh" "$WORK"
 ```
 
-Preparation checks the original CSV fingerprint. If you regenerate the CSV, check the contents before updating the fingerprint because compression alone can change the file. Set `STEAM_RUNTIME` if you already have a prepared runtime. The rental launchers and retry monitors still refer to specific paths and job IDs from the December run. Update those before reusing them.
+Preparation checks the CSV fingerprint. Recompressing the same data can change the fingerprint, so verify the contents before updating it. Set `STEAM_RUNTIME` to reuse an existing runtime. Adjust the rental paths and retry job IDs for your cluster.
 
-### Count labels from the original blocks
+### Aggregate review-level output
 
-If you have the original `block-*.jsonl.gz` files, run the following command with the path to their directory.
+With the original `block-*.jsonl.gz` files, use the following command to count labels by run.
 
 ```bash
 python code/aggregate_blocks.py run_counts.json 4 /path/to/run/results
 ```
 
-The output groups counts by the parent directory name (`run` here). The table export uses [stage_counts.json](evidence/stage_counts.json), which combines runs by annotation stage.
+The parent folder name (`run` here) identifies each run. The table export uses [counts combined by model stage](evidence/stage_counts.json).

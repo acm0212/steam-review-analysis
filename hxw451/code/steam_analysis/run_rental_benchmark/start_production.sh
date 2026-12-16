@@ -23,7 +23,8 @@ pids=()
 for gpu in {0..7}; do
     (
         export CUDA_VISIBLE_DEVICES="$gpu"
-        export VLLM_CACHE_ROOT="$bench/tuned-eight-20261203-140520/gpu-$gpu/vllm-cache"
+        export VLLM_CACHE_ROOT="${STEAM_CACHE_DIR:-$bench/cache}/gpu-$gpu/vllm-cache"
+        mkdir -p "$VLLM_CACHE_ROOT"
         for attempt in {1..3}; do
             if "$bench/.venv-mirror/bin/python" -u "$work/production_worker.py" \
                 --work "$work" --model "$bench/model" --gpu "$gpu"; then

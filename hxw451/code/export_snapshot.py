@@ -1,4 +1,4 @@
-"""Regenerate the published aggregate tables from the packaged snapshot counts."""
+"""Rebuild the RQ4 results from the review counts and GPU timings."""
 
 from collections import Counter, defaultdict
 import csv
@@ -70,10 +70,10 @@ def export(root=ROOT):
     write_csv(output / 'annotation_stages.csv', ['stage', 'models', 'accelerator_hours', 'records_added'], stage_rows)
 
     write_json(output / 'summary.json', {
-        'snapshot': timing['snapshot'],
         'english_source_rows': project['english_source_rows'],
         'distinct_nonempty_input_reviews': included,
         'structured_reviews_analyzed': reviews,
+        'coverage_share': round(reviews / included, 10),
         'records_with_any_aspect': counts['with_mentions'],
         'records_with_specific_aspects': counts['with_specific'],
         'overall_review_denominator': reviews,
@@ -83,6 +83,9 @@ def export(root=ROOT):
         'sample_findings': {
             'gameplay_praise_share': round(aspects['gameplay.praise'] / reviews, 10),
             'gameplay_criticism_share': round(aspects['gameplay.criticism'] / reviews, 10),
+            'performance_praise_share': round(aspects['performance_stability.praise'] / reviews, 10),
+            'performance_criticism_share': round(aspects['performance_stability.criticism'] / reviews, 10),
+            'action_story_praise_share': round(genres['Action']['story_characters.praise'] / genres['Action']['ok'], 10),
             'adventure_story_praise_share': round(genres['Adventure']['story_characters.praise'] / genres['Adventure']['ok'], 10),
             'mmo_community_criticism_share': round(genres['Massively Multiplayer']['community_moderation.criticism'] / genres['Massively Multiplayer']['ok'], 10),
         },

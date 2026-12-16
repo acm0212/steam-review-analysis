@@ -1,7 +1,5 @@
 {
   "elapsed_seconds": 296296,
-  "first_production_job": "2026-12-03T01:54:30-05:00",
-  "snapshot": "2026-12-06T12:12:46-05:00",
   "stages": [
     {
       "accelerator_hours_by_gpu": {
